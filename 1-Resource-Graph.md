@@ -76,5 +76,4 @@ rg.storage.query(type='nvme', count=1).mounts()
 # 1.7. Future Ideas
 
 * What if we have a smart NIC?
-* What if we have FPGAs and ASICs?
-* What if we have
+* What if we have FPGAs and ASICs? 
