@@ -6,7 +6,7 @@ We provide a builtin repo which contains various applications to deploy.
 We refer to applications as "jarivs nodes" which can be connected to form
 "deployment pipelines".
 
-## Dependencies
+# Dependencies
 
 Jarvis-CD depends on jarvis-util. jarvis-util contains functions to execute
 binaries in python and collect their output.
@@ -18,20 +18,40 @@ python3 -m pip install -r requirements.txt
 python3 -m pip install -e .
 ```
 
-## Installation
+# Installation
 
-### 1. Install the jarvis-cd python package
+## 1. Install the jarvis-cd python package
 ```bash
 cd /path/to/jarvis-cd
 python3 -m pip install -r requirements.txt
 python3 -m pip install -e .
 ```
 
-### 2. Generate the jarvis configuration file.
+## 2. Configuring Jarvis
+
+## 2.1. Bootstrapping from a specific machine
+
+Jarivs has been pre-configured on some machines. To bootstrap from
+one of them, run the following:
+
 ```bash
-jarvis init [PRIVATE_DIR] [SHARED_DIR (optional)]
+jarvis bootstrap from ares
 ```
 
+To list available machines, run:
+```bash
+jarvis boostrap list
+```
+
+## 2.2. Creating a new configuration
+
+A configuration can be generated as follows:
+```bash
+jarvis init [CONFIG_DIR] [PRIVATE_DIR] [SHARED_DIR (optional)]
+```
+
+* **CONFIG_DIR:** A directory where jarvis metadata for nodes and pipelines
+are stored. This directory can be anywhere that the current user can access.
 * **PRIVATE_DIR:** A directory which is common across all machines, but
 stores data locally to the machine. Some jarvis nodes require certain data to
 be stored per-machine. OrangeFS is an example.
