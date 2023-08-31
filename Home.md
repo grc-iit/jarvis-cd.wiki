@@ -6,7 +6,7 @@ We provide a builtin repo which contains various applications to deploy.
 We refer to applications as "jarivs pkgs" which can be connected to form
 "deployment pipelines".
 
-# Dependencies
+# 0.1 Dependencies
 
 Jarvis-CD depends on jarvis-util. jarvis-util contains functions to execute
 binaries in python and collect their output.
@@ -18,18 +18,18 @@ python3 -m pip install -r requirements.txt
 python3 -m pip install -e .
 ```
 
-# Installation
+# 0.2. Installation
 
-## 1. Install the jarvis-cd python package
+## 0.2.1. Install the jarvis-cd python package
 ```bash
 cd /path/to/jarvis-cd
 python3 -m pip install -r requirements.txt
 python3 -m pip install -e .
 ```
 
-## 2. Configuring Jarvis
+## 0.2. Configuring Jarvis
 
-## 2.1. Bootstrapping from a specific machine
+## 0.2.1. Bootstrapping from a specific machine
 
 Jarivs has been pre-configured on some machines. To bootstrap from
 one of them, run the following:
@@ -45,7 +45,7 @@ To check the set of available machines to bootstrap from, run:
 jarvis boostrap list
 ```
 
-## 2.2. Creating a new configuration
+## 0.2.2. Creating a new configuration
 
 A configuration can be generated as follows:
 ```bash
