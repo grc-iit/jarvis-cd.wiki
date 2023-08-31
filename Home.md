@@ -40,7 +40,7 @@ jarvis bootstrap from ares
 
 NOTE: Jarvis must be installed from the compute nodes in Ares, NOT the master node. This is because we store configuration data in /mnt/ssd by default, which is only on compute nodes. We do not store data in /tmp since it will be eventually destroyed.
 
-To list available machines, run:
+To check the set of available machines to bootstrap from, run:
 ```bash
 jarvis boostrap list
 ```
